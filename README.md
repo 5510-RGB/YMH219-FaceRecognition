@@ -21,3 +21,6 @@ Nesne Tabanlı Programlama (YMH 219) dersi kapsamında geliştirilmiş, OpenCvSh
 - ## Geliştirici Bilgileri
 - **Ad Soyad:** Mehmet Polat Maç
 - **Öğrenci Numarası:** 240542010
+- ## Ekran Görüntüleri ve Geliştirme Ortamı Notu
+> **Geliştirme Ortamı Bilgilendirmesi:** Bu proje macOS (Apple Silicon) işletim sistemi üzerinde geliştirilmiştir. Uygulama arayüzü Windows'a özgü `System.Windows.Forms` (`net8.0-windows`) mimarisini kullandığı için macOS ortamında yerel olarak çalıştırılamamakta ve çalışma zamanı ekran görüntüsü alınamamaktadır. Tüm sınıf tasarımları, event yapıları ve `.csproj` yapılandırması Windows ortamında doğrudan derlenip çalışacak şekilde standartlara uygun olarak hazırlanmıştır.
+
