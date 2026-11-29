@@ -18,3 +18,6 @@ Nesne Tabanlı Programlama (YMH 219) dersi kapsamında geliştirilmiş, OpenCvSh
 ## Uygulamanın Temel Özellikleri
 - **Çoklu Kaynak Desteği:** Web kamerası üzerinden gerçek zamanlı veya dosya sisteminden seçilen görseller üzerinden yüz algılama (`FaceDetectorEngine`).
 - **Yerel Örnek Veri Kümesi ve Tanıma:** Uygulama içerisinden gönüllü kişilere ait yüz örneklerini etiketleyerek kaydetme ve histogram korelasyonu ile güven skoru (
+- ## Geliştirici Bilgileri
+- **Ad Soyad:** Mehmet Polat Maç
+- **Öğrenci Numarası:** 240542010
